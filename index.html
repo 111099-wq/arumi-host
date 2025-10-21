@@ -1,0 +1,844 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selamat Pagi Sayang! 💕☀️</title>
+    <style>
+        body {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Comic Sans MS', cursive, sans-serif;
+            background: linear-gradient(135deg, #ff9a9e, #fecfef, #ffc3a0, #ffafbd, #ffecd2);
+            background-size: 400% 400%;
+            animation: romanticGradient 12s ease infinite;
+            min-height: 100%;
+            overflow-x: hidden;
+            cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20"><text y="18" font-size="18">💕</text></svg>'), auto;
+        }
+
+        html {
+            height: 100%;
+        }
+
+        @keyframes romanticGradient {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+            text-align: center;
+            position: relative;
+        }
+
+        .romantic-sun {
+            font-size: 8rem;
+            margin: 20px 0;
+            animation: romanticSunDance 3s ease-in-out infinite;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-shadow: 0 0 30px rgba(255, 165, 0, 0.8);
+            position: relative;
+        }
+
+        .romantic-sun::after {
+            content: '😘';
+            position: absolute;
+            top: -20px;
+            right: -20px;
+            font-size: 2rem;
+            animation: wink 2s infinite;
+        }
+
+        .romantic-sun:hover {
+            transform: scale(1.3) rotate(360deg);
+            animation-duration: 0.5s;
+        }
+
+        @keyframes romanticSunDance {
+            0%, 100% { transform: rotate(0deg) scale(1); }
+            25% { transform: rotate(5deg) scale(1.05); }
+            50% { transform: rotate(0deg) scale(1.1); }
+            75% { transform: rotate(-5deg) scale(1.05); }
+        }
+
+        @keyframes wink {
+            0%, 90%, 100% { opacity: 0; transform: scale(0); }
+            5%, 85% { opacity: 1; transform: scale(1); }
+        }
+
+        .header {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 30px;
+            padding: 40px;
+            margin-bottom: 30px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+            backdrop-filter: blur(15px);
+            border: 4px solid #ff9a9e;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .header::before {
+            content: '💕☀️💕☀️💕☀️💕';
+            position: absolute;
+            top: 10px;
+            left: 0;
+            right: 0;
+            font-size: 1.5rem;
+            animation: loveMarquee 5s linear infinite;
+        }
+
+        @keyframes loveMarquee {
+            0% { transform: translateX(100%); }
+            100% { transform: translateX(-100%); }
+        }
+
+        .title {
+            font-size: 3.5rem;
+            color: #e91e63;
+            margin: 30px 0 20px 0;
+            text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.2);
+            animation: heartBeat 2s ease-in-out infinite;
+        }
+
+        @keyframes heartBeat {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+
+        .time-display {
+            font-size: 2rem;
+            color: #333;
+            margin-bottom: 20px;
+            background: linear-gradient(45deg, #ff9a9e, #fecfef);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            font-weight: bold;
+        }
+
+        .sweet-button {
+            background: linear-gradient(45deg, #ff6b6b, #ee5a52);
+            border: none;
+            border-radius: 50px;
+            padding: 20px 40px;
+            font-size: 1.3rem;
+            color: white;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 25px rgba(238, 90, 82, 0.4);
+            margin: 15px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .sweet-button::before {
+            content: '💖';
+            position: absolute;
+            top: 50%;
+            left: -30px;
+            transform: translateY(-50%);
+            transition: all 0.3s ease;
+        }
+
+        .sweet-button:hover {
+            transform: translateY(-8px) scale(1.05);
+            box-shadow: 0 15px 35px rgba(238, 90, 82, 0.6);
+            padding-left: 60px;
+        }
+
+        .sweet-button:hover::before {
+            left: 20px;
+        }
+
+        .love-message {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 25px;
+            padding: 35px;
+            margin: 30px 0;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+            transform: scale(0) rotate(180deg);
+            transition: all 0.8s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+            border: 3px solid #ff9a9e;
+            position: relative;
+        }
+
+        .love-message::after {
+            content: '💕';
+            position: absolute;
+            top: -15px;
+            right: -15px;
+            font-size: 2rem;
+            animation: floatingHeart 2s ease-in-out infinite;
+        }
+
+        @keyframes floatingHeart {
+            0%, 100% { transform: translateY(0) rotate(0deg); }
+            50% { transform: translateY(-10px) rotate(10deg); }
+        }
+
+        .love-message.show {
+            transform: scale(1) rotate(0deg);
+        }
+
+        .message-text {
+            font-size: 1.5rem;
+            color: #333;
+            line-height: 1.8;
+            margin-bottom: 25px;
+        }
+
+        .cute-emoji {
+            font-size: 5rem;
+            margin: 30px 0;
+            animation: cuteWiggle 2s ease-in-out infinite;
+            display: inline-block;
+            cursor: pointer;
+        }
+
+        .cute-emoji:hover {
+            animation: cuteExcited 0.8s ease-in-out;
+        }
+
+        @keyframes cuteWiggle {
+            0%, 100% { transform: rotate(0deg); }
+            25% { transform: rotate(-3deg) translateY(-5px); }
+            50% { transform: rotate(3deg) translateY(-8px); }
+            75% { transform: rotate(-2deg) translateY(-3px); }
+        }
+
+        @keyframes cuteExcited {
+            0% { transform: rotate(0deg) scale(1); }
+            25% { transform: rotate(15deg) scale(1.2); }
+            50% { transform: rotate(-15deg) scale(1.3); }
+            75% { transform: rotate(10deg) scale(1.2); }
+            100% { transform: rotate(0deg) scale(1); }
+        }
+
+        .love-meter {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 25px;
+            padding: 35px;
+            margin: 30px 0;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+            border: 3px solid #ff6b6b;
+        }
+
+        .meter-bar {
+            width: 100%;
+            height: 40px;
+            background: #f0f0f0;
+            border-radius: 20px;
+            overflow: hidden;
+            margin: 25px 0;
+            position: relative;
+            border: 2px solid #ff9a9e;
+        }
+
+        .meter-fill {
+            height: 100%;
+            background: linear-gradient(45deg, #ff6b6b, #ee5a52, #ff9a9e);
+            border-radius: 20px;
+            width: 0%;
+            transition: width 3s ease-in-out;
+            position: relative;
+        }
+
+        .meter-fill::after {
+            content: '💖';
+            position: absolute;
+            top: 50%;
+            right: 10px;
+            transform: translateY(-50%);
+            font-size: 1.5rem;
+            animation: heartPulse 1s infinite;
+        }
+
+        @keyframes heartPulse {
+            0%, 100% { transform: translateY(-50%) scale(1); }
+            50% { transform: translateY(-50%) scale(1.2); }
+        }
+
+        .wake-up-section {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 25px;
+            padding: 40px;
+            margin: 40px 0;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+            border: 3px solid #ffc3a0;
+            position: relative;
+        }
+
+        .answer-buttons {
+            display: flex;
+            gap: 25px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+
+        .awake-button {
+            background: linear-gradient(45deg, #4CAF50, #45a049);
+            border: none;
+            border-radius: 50px;
+            padding: 20px 40px;
+            font-size: 1.3rem;
+            color: white;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 25px rgba(76, 175, 80, 0.4);
+            animation: lovePulse 2s infinite;
+            position: relative;
+        }
+
+        .awake-button::after {
+            content: '😘';
+            position: absolute;
+            top: -10px;
+            right: -10px;
+            font-size: 1.5rem;
+            animation: kiss 3s infinite;
+        }
+
+        @keyframes kiss {
+            0%, 90%, 100% { opacity: 0; transform: scale(0) rotate(0deg); }
+            5%, 85% { opacity: 1; transform: scale(1) rotate(360deg); }
+        }
+
+        @keyframes lovePulse {
+            0% { transform: scale(1); box-shadow: 0 10px 25px rgba(76, 175, 80, 0.4); }
+            50% { transform: scale(1.05); box-shadow: 0 15px 35px rgba(76, 175, 80, 0.6); }
+            100% { transform: scale(1); box-shadow: 0 10px 25px rgba(76, 175, 80, 0.4); }
+        }
+
+        .sleepy-button {
+            background: linear-gradient(45deg, #9e9e9e, #757575);
+            border: none;
+            border-radius: 50px;
+            padding: 20px 40px;
+            font-size: 1.3rem;
+            color: white;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            box-shadow: 0 10px 25px rgba(158, 158, 158, 0.4);
+            position: relative;
+        }
+
+        .sleepy-button:hover {
+            animation: sleepyEscape 0.6s ease-in-out;
+        }
+
+        @keyframes sleepyEscape {
+            0% { transform: translateX(0); }
+            25% { transform: translateX(-40px) rotate(-15deg); }
+            50% { transform: translateX(40px) rotate(15deg); }
+            75% { transform: translateX(-20px) rotate(-8deg); }
+            100% { transform: translateX(0) rotate(0deg); }
+        }
+
+        .final-love {
+            background: linear-gradient(45deg, #ff9a9e, #fecfef);
+            border-radius: 30px;
+            padding: 50px;
+            margin: 40px 0;
+            box-shadow: 0 25px 60px rgba(0, 0, 0, 0.2);
+            display: none;
+            border: 5px solid #fff;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .final-love::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent);
+            animation: loveShine 3s infinite;
+        }
+
+        @keyframes loveShine {
+            0% { left: -100%; }
+            100% { left: 100%; }
+        }
+
+        .final-love.show {
+            display: block;
+            animation: loveExplosion 1.2s ease-out;
+        }
+
+        @keyframes loveExplosion {
+            0% {
+                opacity: 0;
+                transform: scale(0.2) rotate(-360deg);
+            }
+            50% {
+                transform: scale(1.1) rotate(-180deg);
+            }
+            100% {
+                opacity: 1;
+                transform: scale(1) rotate(0deg);
+            }
+        }
+
+        .floating-love {
+            position: absolute;
+            font-size: 2.5rem;
+            pointer-events: none;
+            animation: floatLove 5s ease-in-out forwards;
+        }
+
+        @keyframes floatLove {
+            0% {
+                opacity: 1;
+                transform: translateY(0) rotate(0deg) scale(1);
+            }
+            50% {
+                transform: translateY(-200px) rotate(180deg) scale(1.5);
+            }
+            100% {
+                opacity: 0;
+                transform: translateY(-400px) rotate(360deg) scale(0.3);
+            }
+        }
+
+        .kiss-countdown {
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 20px;
+            padding: 30px;
+            margin: 30px 0;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            border: 3px dashed #ff6b6b;
+            display: none;
+        }
+
+        .kiss-countdown.show {
+            display: block;
+            animation: kissAppear 0.8s ease-out;
+        }
+
+        @keyframes kissAppear {
+            0% {
+                transform: scale(0) rotate(0deg);
+                opacity: 0;
+            }
+            50% {
+                transform: scale(1.2) rotate(180deg);
+                opacity: 0.8;
+            }
+            100% {
+                transform: scale(1) rotate(360deg);
+                opacity: 1;
+            }
+        }
+
+        .virtual-kiss {
+            font-size: 6rem;
+            animation: virtualKiss 1s ease-in-out;
+            display: inline-block;
+        }
+
+        @keyframes virtualKiss {
+            0% { transform: scale(0) rotate(0deg); }
+            50% { transform: scale(1.3) rotate(180deg); }
+            100% { transform: scale(1) rotate(360deg); }
+        }
+
+        @media (max-width: 768px) {
+            .title {
+                font-size: 2.5rem;
+            }
+            
+            .romantic-sun {
+                font-size: 6rem;
+            }
+            
+            .container {
+                padding: 15px;
+            }
+            
+            .answer-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="romantic-sun" onclick="sunKiss()">☀️</div>
+            <h1 class="title">Selamat Pagi Sayang! 💕</h1>
+            <div class="time-display" id="currentTime"></div>
+            <p style="font-size: 1.4rem; color: #666; margin-top: 30px;">
+                Bangun tidur langsung kangen sama kamu! Gimana tidurnya? Mimpi indah kan? 🥰
+            </p>
+            <button class="sweet-button" onclick="startLoveMessage()">Aww... sweet banget! 💖</button>
+        </div>
+
+        <div id="loveMessage1" class="love-message">
+            <div class="cute-emoji" onclick="coffeeDate()">☕</div>
+            <p class="message-text">
+                Tau gak? Kamu itu kayak <strong>kopi pagi</strong> aku... 
+                Tanpa kamu, hari aku gak lengkap dan mata aku gak bisa kebuka! ☕💕
+            </p>
+            <button class="sweet-button" onclick="showLoveMessage2()">Hehe lucu deh! 😊</button>
+        </div>
+
+        <div id="kissCountdown" class="kiss-countdown">
+            <h3 style="color: #e91e63; margin-bottom: 20px;">💋 VIRTUAL COFFEE DATE 💋</h3>
+            <p style="font-size: 1.3rem; color: #333;">Yuk kita coffee date virtual sambil video call nanti! ☕📱</p>
+            <div class="virtual-kiss">😘</div>
+            <p style="color: #ff6b6b; font-size: 1.2rem; margin-top: 15px;">
+                *Sending virtual kiss and warm hug* 🤗
+            </p>
+            <button class="sweet-button" onclick="showLoveMessage2()">Iya dong! Miss you! 💕</button>
+        </div>
+
+        <div id="loveMessage2" class="love-message">
+            <div class="cute-emoji" onclick="heartReaction()">🥰</div>
+            <p class="message-text">
+                Senyum kamu itu <strong>WiFi premium</strong> buat hati aku! 
+                Sinyal love-nya selalu full bar! 📶💖
+            </p>
+            <button class="sweet-button" onclick="showLoveMeter()">Kamu juga bikin aku happy! 😍</button>
+        </div>
+
+        <div id="loveMeter" class="love-meter" style="display: none;">
+            <h3 style="color: #e91e63; margin-bottom: 20px;">💖 LOVE METER PAGI 💖</h3>
+            <p style="font-size: 1.3rem; color: #333;">Mengukur level kangen sama kamu...</p>
+            <div class="meter-bar">
+                <div class="meter-fill" id="meterFill"></div>
+            </div>
+            <p id="loveText" style="font-size: 1.4rem; color: #e91e63; font-weight: bold;">0% - Loading love... 💕</p>
+            <button class="sweet-button" onclick="showWakeUpQuestion()" style="margin-top: 25px;">
+                Cek status bangun tidur! 😴
+            </button>
+        </div>
+
+        <div id="wakeUpSection" class="wake-up-section" style="display: none;">
+            <div style="font-size: 4rem; margin: 25px 0; animation: cuteWiggle 2s ease-in-out infinite;">😴</div>
+            <h2 style="color: #e91e63; margin-bottom: 25px;">Udah bangun belum sayang? 🥱</h2>
+            <p class="message-text">Jujur ya... masih ngantuk atau udah seger? Aku mau tau nih! 😘</p>
+            <div class="answer-buttons">
+                <button class="awake-button" onclick="showFinalLove()">Udah bangun! Kangen kamu! 💕</button>
+                <button class="sleepy-button" id="sleepyBtn" onclick="runSleepyButton()">Masih ngantuk nih... 😵‍💫</button>
+            </div>
+        </div>
+
+        <div id="finalLove" class="final-love">
+            <div style="font-size: 5rem; margin: 30px 0; position: relative; z-index: 1;">💖</div>
+            <h2 style="color: #fff; margin-bottom: 30px; position: relative; z-index: 1;">GOOD MORNING MY LOVE! 🌅</h2>
+            <p style="color: #fff; font-size: 1.5rem; line-height: 1.9; position: relative; z-index: 1;">
+                Semoga hari ini jadi hari yang <strong>amazing</strong> buat kamu sayang! 
+                Aku doain semua yang kamu lakuin hari ini lancar dan sukses! 
+                Jangan lupa makan, minum, dan jaga kesehatan ya! 
+                <br><br>
+                <strong>I love you to the moon and back! 🌙✨</strong>
+            </p>
+            <div style="margin-top: 40px; position: relative; z-index: 1;">
+                <span style="font-size: 3rem;">💕🌟💖✨💕</span>
+            </div>
+            <button class="sweet-button" onclick="createLoveExplosion()" style="margin-top: 30px; position: relative; z-index: 1;">
+                Send Love Explosion! 💥💕
+            </button>
+        </div>
+    </div>
+
+    <script>
+        let sleepyClicks = 0;
+        let loveLevel = 0;
+
+        // Update time
+        function updateTime() {
+            const now = new Date();
+            const timeString = now.toLocaleTimeString('id-ID');
+            const greeting = getTimeGreeting();
+            document.getElementById('currentTime').textContent = `${greeting} - ${timeString}`;
+        }
+
+        function getTimeGreeting() {
+            const hour = new Date().getHours();
+            if (hour < 10) return "Pagi banget nih!";
+            if (hour < 12) return "Selamat pagi sayang!";
+            if (hour < 15) return "Udah siang nih!";
+            if (hour < 18) return "Selamat sore!";
+            return "Selamat malam!";
+        }
+
+        updateTime();
+        setInterval(updateTime, 1000);
+
+        function startLoveMessage() {
+            const loveMessage = document.getElementById('loveMessage1');
+            loveMessage.classList.add('show');
+            createFloatingLove(['💕', '☕', '💖', '🥰']);
+        }
+
+        function coffeeDate() {
+            const kissCountdown = document.getElementById('kissCountdown');
+            kissCountdown.classList.add('show');
+            createFloatingLove(['☕', '💋', '📱', '💕']);
+            
+            // Make coffee emoji excited
+            const coffee = document.querySelector('.cute-emoji');
+            coffee.style.animation = 'cuteExcited 0.8s ease-in-out';
+            setTimeout(() => {
+                coffee.style.animation = 'cuteWiggle 2s ease-in-out infinite';
+            }, 800);
+        }
+
+        function showLoveMessage2() {
+            const loveMessage2 = document.getElementById('loveMessage2');
+            loveMessage2.classList.add('show');
+            createFloatingLove(['📶', '💖', '💕', '😍']);
+        }
+
+        function heartReaction() {
+            createFloatingLove(['🥰', '💖', '😍', '💕']);
+            // Create heart explosion around the emoji
+            for (let i = 0; i < 8; i++) {
+                setTimeout(() => {
+                    const heart = document.createElement('div');
+                    heart.innerHTML = '💕';
+                    heart.style.position = 'absolute';
+                    heart.style.left = '50%';
+                    heart.style.top = '50%';
+                    heart.style.fontSize = '2rem';
+                    heart.style.pointerEvents = 'none';
+                    heart.style.animation = 'floatLove 3s ease-out forwards';
+                    heart.style.transform = `translate(-50%, -50%) rotate(${i * 45}deg) translateY(-50px)`;
+                    document.body.appendChild(heart);
+                    
+                    setTimeout(() => {
+                        heart.remove();
+                    }, 3000);
+                }, i * 100);
+            }
+        }
+
+        function showLoveMeter() {
+            const loveMeter = document.getElementById('loveMeter');
+            loveMeter.style.display = 'block';
+            
+            setTimeout(() => {
+                fillLoveMeter();
+            }, 500);
+            
+            createFloatingLove(['💖', '📊', '💕', '🥰']);
+        }
+
+        function fillLoveMeter() {
+            const meterFill = document.getElementById('meterFill');
+            const loveText = document.getElementById('loveText');
+            
+            const interval = setInterval(() => {
+                loveLevel += 3;
+                meterFill.style.width = loveLevel + '%';
+                
+                if (loveLevel <= 25) {
+                    loveText.textContent = `${loveLevel}% - Mulai kangen nih... 💕`;
+                } else if (loveLevel <= 50) {
+                    loveText.textContent = `${loveLevel}% - Kangen banget! 😘`;
+                } else if (loveLevel <= 75) {
+                    loveText.textContent = `${loveLevel}% - Love level tinggi! 💖`;
+                } else if (loveLevel < 100) {
+                    loveText.textContent = `${loveLevel}% - Almost full love! 🥰`;
+                } else {
+                    loveText.textContent = `${loveLevel}% - LOVE OVERLOAD! 💕💖💕`;
+                    clearInterval(interval);
+                    // Create mini heart explosion
+                    createFloatingLove(['💖', '💕', '💗', '💝']);
+                }
+            }, 80);
+        }
+
+        function showWakeUpQuestion() {
+            const wakeUpSection = document.getElementById('wakeUpSection');
+            wakeUpSection.style.display = 'block';
+            setTimeout(() => {
+                wakeUpSection.classList.add('show');
+            }, 100);
+            createFloatingLove(['😴', '🥱', '💤', '☕']);
+        }
+
+        function runSleepyButton() {
+            const sleepyBtn = document.getElementById('sleepyBtn');
+            const sweetMessages = [
+                "Minum kopi dulu yuk! ☕",
+                "Aku kirim virtual hug! 🤗",
+                "Cuci muka pakai air dingin! 💦",
+                "Aku doain biar seger! 🙏",
+                "Udah deh, bilang aja udah bangun! 😘"
+            ];
+            
+            sleepyClicks++;
+            
+            if (sleepyClicks < sweetMessages.length) {
+                sleepyBtn.textContent = sweetMessages[sleepyClicks - 1];
+            }
+            
+            // Make button run away
+            const container = sleepyBtn.parentElement;
+            const maxX = container.offsetWidth - sleepyBtn.offsetWidth;
+            const maxY = container.offsetHeight - sleepyBtn.offsetHeight;
+            
+            const randomX = Math.random() * maxX;
+            const randomY = Math.random() * maxY;
+            
+            sleepyBtn.style.position = 'absolute';
+            sleepyBtn.style.left = randomX + 'px';
+            sleepyBtn.style.top = randomY + 'px';
+            sleepyBtn.style.transform = `rotate(${Math.random() * 360}deg)`;
+            
+            createFloatingLove(['😴', '💨', '🏃‍♂️', '😂']);
+            
+            if (sleepyClicks >= 4) {
+                sleepyBtn.style.fontSize = '1rem';
+                sleepyBtn.style.padding = '15px 30px';
+                sleepyBtn.textContent = "Oke oke, aku udah bangun! 🏳️";
+            }
+        }
+
+        function showFinalLove() {
+            const finalLove = document.getElementById('finalLove');
+            finalLove.classList.add('show');
+            createMassiveLoveExplosion();
+            
+            setTimeout(() => {
+                finalLove.scrollIntoView({ behavior: 'smooth' });
+            }, 600);
+        }
+
+        function sunKiss() {
+            // Create multiple kiss effects
+            for (let i = 0; i < 10; i++) {
+                setTimeout(() => {
+                    const kiss = document.createElement('div');
+                    kiss.innerHTML = ['😘', '💋', '💕', '💖', '😍'][Math.floor(Math.random() * 5)];
+                    kiss.style.position = 'fixed';
+                    kiss.style.left = Math.random() * window.innerWidth + 'px';
+                    kiss.style.top = Math.random() * window.innerHeight + 'px';
+                    kiss.style.fontSize = '3rem';
+                    kiss.style.pointerEvents = 'none';
+                    kiss.style.animation = 'floatLove 3s ease-out forwards';
+                    kiss.style.zIndex = '1000';
+                    document.body.appendChild(kiss);
+                    
+                    setTimeout(() => {
+                        kiss.remove();
+                    }, 3000);
+                }, i * 150);
+            }
+            
+            createFloatingLove(['😘', '💋', '💕', '🌞']);
+        }
+
+        function createFloatingLove(emojis) {
+            for (let i = 0; i < 12; i++) {
+                setTimeout(() => {
+                    const element = document.createElement('div');
+                    element.className = 'floating-love';
+                    element.innerHTML = emojis[Math.floor(Math.random() * emojis.length)];
+                    element.style.left = Math.random() * window.innerWidth + 'px';
+                    element.style.top = window.innerHeight + 'px';
+                    element.style.color = `hsl(${Math.random() * 60 + 300}, 80%, 70%)`;
+                    document.body.appendChild(element);
+                    
+                    setTimeout(() => {
+                        element.remove();
+                    }, 5000);
+                }, i * 100);
+            }
+        }
+
+        function createMassiveLoveExplosion() {
+            const loveEmojis = ['💕', '💖', '💗', '💝', '❤️', '🧡', '💛', '💚', '💙', '💜', '🤍', '🖤', '🤎', '💔', '❣️', '💟'];
+            
+            for (let i = 0; i < 35; i++) {
+                setTimeout(() => {
+                    const element = document.createElement('div');
+                    element.className = 'floating-love';
+                    element.innerHTML = loveEmojis[Math.floor(Math.random() * loveEmojis.length)];
+                    element.style.left = Math.random() * window.innerWidth + 'px';
+                    element.style.top = window.innerHeight + 'px';
+                    element.style.fontSize = (Math.random() * 3 + 2) + 'rem';
+                    element.style.animationDuration = (Math.random() * 3 + 3) + 's';
+                    document.body.appendChild(element);
+                    
+                    setTimeout(() => {
+                        element.remove();
+                    }, 6000);
+                }, i * 50);
+            }
+        }
+
+        function createLoveExplosion() {
+            const explosionEmojis = ['💥', '💖', '💕', '✨', '🌟', '💫', '🎆', '🎉', '💝', '🎁'];
+            
+            for (let i = 0; i < 50; i++) {
+                setTimeout(() => {
+                    const element = document.createElement('div');
+                    element.className = 'floating-love';
+                    element.innerHTML = explosionEmojis[Math.floor(Math.random() * explosionEmojis.length)];
+                    element.style.left = Math.random() * window.innerWidth + 'px';
+                    element.style.top = window.innerHeight + 'px';
+                    element.style.fontSize = (Math.random() * 4 + 2) + 'rem';
+                    element.style.animationDuration = (Math.random() * 2 + 3) + 's';
+                    document.body.appendChild(element);
+                    
+                    setTimeout(() => {
+                        element.remove();
+                    }, 5000);
+                }, i * 40);
+            }
+        }
+
+        // Random floating hearts
+        setInterval(() => {
+            if (Math.random() < 0.4) {
+                const randomLove = ['💕', '💖', '✨', '🌟', '💫'];
+                const element = document.createElement('div');
+                element.className = 'floating-love';
+                element.innerHTML = randomLove[Math.floor(Math.random() * randomLove.length)];
+                element.style.left = Math.random() * window.innerWidth + 'px';
+                element.style.top = window.innerHeight + 'px';
+                element.style.fontSize = '2rem';
+                document.body.appendChild(element);
+                
+                setTimeout(() => {
+                    element.remove();
+                }, 5000);
+            }
+        }, 3000);
+
+        // Easter egg: Click anywhere for hearts
+        document.addEventListener('click', function(e) {
+            if (e.target.tagName !== 'BUTTON' && !e.target.classList.contains('romantic-sun') && !e.target.classList.contains('cute-emoji')) {
+                const loveVibes = ['💕', '💖', '💗', '💝'];
+                const vibe = document.createElement('div');
+                vibe.innerHTML = loveVibes[Math.floor(Math.random() * loveVibes.length)];
+                vibe.style.position = 'absolute';
+                vibe.style.left = e.pageX + 'px';
+                vibe.style.top = e.pageY + 'px';
+                vibe.style.fontSize = '2rem';
+                vibe.style.pointerEvents = 'none';
+                vibe.style.animation = 'floatLove 3s ease-out forwards';
+                document.body.appendChild(vibe);
+                
+                setTimeout(() => {
+                    vibe.remove();
+                }, 3000);
+            }
+        });
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9921009bc2baea76',t:'MTc2MTA1MjMwMy4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
